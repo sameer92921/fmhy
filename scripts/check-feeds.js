@@ -51,7 +51,7 @@ function read(url, method = 'GET', redirects = 4) {
       res.on('error',reject)
       res.on('data', chunk => {
         text += chunk
-        if (text.length > 256000) res.destroy(new Error('Oversized playlist'))
+        if (text.length > 2097152) res.destroy(new Error('Oversized playlist'))
       })
       res.on('end', () => {
         if (!text.trim().startsWith('#EXTM3U') || /#EXT-X-(?:SESSION-)?KEY:(?!METHOD=NONE)/.test(text)) {

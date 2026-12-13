@@ -1,6 +1,6 @@
 {
   "id": "org.sameer92921.fmhy.live",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "FMHY Live",
   "description": "Live TV with direct HLS feeds. Browse sports, Indian channels, news, TV and music. Pick a feed in the Stremio player.",
   "types": [

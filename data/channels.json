@@ -2628,12 +2628,7 @@
     ],
     "feeds": [
       {
-        "label": "Source 1",
-        "quality": "1080p",
-        "url": "https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8"
-      },
-      {
-        "label": "Source 2",
+        "label": "Live",
         "quality": "720p",
         "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8"
       }
@@ -2680,23 +2675,6 @@
         "label": "Live",
         "quality": "1080p",
         "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "fmhy_megatv_us",
-    "name": "Mega TV",
-    "code": "US",
-    "country": "United States",
-    "group": "TV",
-    "genre": "General TV",
-    "iptvId": "MegaTV.us",
-    "listings": [],
-    "feeds": [
-      {
-        "label": "WSBS-DT1",
-        "quality": "1080p",
-        "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8"
       }
     ]
   },
@@ -2812,11 +2790,6 @@
       }
     ],
     "feeds": [
-      {
-        "label": "Source 1",
-        "quality": "1080p",
-        "url": "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8"
-      },
       {
         "label": "Friuli Venezia Giulia",
         "quality": "408p",

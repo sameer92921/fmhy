@@ -1,12 +1,11 @@
 # FMHY Live
 
-A Stremio TV add-on with **146 channels** and **207 direct HTTPS HLS feeds** in the initial catalog. One Vercel function serves the manifest, catalogs, metadata and stream lists. The player requests media directly from each feed. There is no local server, browser playback fallback, sign-in or video relay in this project.
+A Stremio TV add-on with **145 channels** and **204 direct HTTPS HLS feeds** in the initial catalog. One Vercel function serves the manifest, catalogs, metadata and stream lists. The player requests media directly from each feed. There is no local server, browser playback fallback, sign-in or video relay in this project.
 
 ## Install
 
-1. [Import this repository into Vercel](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fsameer92921%2Ffmhy). Keep the root directory at the repository root, use **Other** and the default build settings. There are no required environment variables.
-2. Open the public production deployment. Select **Install in Stremio**, or use **Copy URL** and paste that HTTPS link into the Stremio add-on search. The URL ends in `/manifest.json`. Hosting just the JSON file leaves the other routes unavailable.
-3. In **Discover → TV**, select an FMHY catalog. Select a channel and choose a feed. If the old local guide is still installed in your Stremio account, remove that entry in My Add-ons.
+1. Open [FMHY Live](https://fmhy-five.vercel.app/) and select **Install in Stremio**, or paste [the manifest URL](https://fmhy-five.vercel.app/manifest.json) into the Stremio add-on search.
+2. In **Discover → TV**, select an FMHY catalog. Select a channel and choose a feed. If the old local guide is still installed in your Stremio account, remove that entry in My Add-ons.
 
 Use a Stremio client with HLS playback. The add-on returns direct [Stremio stream objects](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/api/responses/stream.md). Browser clients can require a streaming service. Device codec support, location and upstream availability affect playback.
 
@@ -18,12 +17,14 @@ Use a Stremio client with HLS playback. The add-on returns direct [Stremio strea
 | India | 21 | News, music, sport, culture and TV |
 | Guide matches | 55 | DaddyLive, TimStreams, PPV.ST and OnDemand |
 | News & weather | 28 | World news, Indian news, business and weather |
-| TV & music | 50 | General TV, music, documentaries, entertainment and lifestyle |
-| All channels | 146 | Genre, channel search and country search |
+| TV & music | 49 | General TV, music, documentaries, entertainment and lifestyle |
+| All channels | 145 | Genre, channel search and country search |
 
 Catalogs overlap. The guide filters identify channel names found in those directories. All playable URLs in this release come from [IPTV-org](https://github.com/iptv-org/iptv). Read [the source report](SOURCES.md) for the original providers, matching method, tests and limits. Live event pages are excluded.
 
 ## How to check a deployment
+
+For a separate deployment, [import this repository into Vercel](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2Fsameer92921%2Ffmhy). Keep the repository root, use **Other** and the default build settings. There are no required environment variables. The install page automatically uses the deployment domain.
 
 Open these paths on the deployed domain. They should return JSON without a login prompt. If the manifest asks you to sign in, check [Vercel deployment protection](https://vercel.com/docs/deployment-protection) for the production URL.
 
