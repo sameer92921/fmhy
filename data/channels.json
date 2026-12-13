@@ -1,0 +1,3144 @@
+[
+  {
+    "id": "fmhy_ddsports_in",
+    "name": "DD Sports",
+    "code": "IN",
+    "country": "India",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "DDSports.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "label": "Source 3",
+        "quality": "720p",
+        "url": "https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fifaplus_uk",
+    "name": "FIFA+",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Football",
+    "iptvId": "FIFAPlus.uk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "English",
+        "quality": "1080p",
+        "url": "https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8"
+      },
+      {
+        "label": "USA",
+        "quality": "720p",
+        "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+        "label": "Latin America · Spanish",
+        "quality": "720p",
+        "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tennischannel_us",
+    "name": "Tennis Channel",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Tennis",
+    "iptvId": "TennisChannel.us",
+    "listings": [
+      {
+        "provider": "OnDemand",
+        "name": "Tennis Channel"
+      },
+      {
+        "provider": "DaddyLive",
+        "name": "Tennis Channel"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "Tennis Channel"
+      },
+      {
+        "provider": "PPV.ST",
+        "name": "Tennis Channel"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "International",
+        "quality": "720p",
+        "url": "https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_redbulltv_at",
+    "name": "Red Bull TV",
+    "code": "AT",
+    "country": "Austria",
+    "group": "Sports",
+    "genre": "Action sports",
+    "iptvId": "RedBullTV.at",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "UK",
+        "quality": "1080p",
+        "url": "https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8"
+      },
+      {
+        "label": "Germany",
+        "quality": "1080p",
+        "url": "https://769a97d9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1JlZEJ1bGxUVl9ITFM/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rallytv_us",
+    "name": "Rally TV",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "RallyTV.us",
+    "listings": [
+      {
+        "provider": "OnDemand",
+        "name": "Rally TV"
+      },
+      {
+        "provider": "DaddyLive",
+        "name": "Rally Tv"
+      },
+      {
+        "provider": "PPV.ST",
+        "name": "Rally TV"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nhlnetwork_us",
+    "name": "NHL Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Team sports",
+    "iptvId": "NHLNetwork.us",
+    "listings": [
+      {
+        "provider": "OnDemand",
+        "name": "NHL Network"
+      },
+      {
+        "provider": "DaddyLive",
+        "name": "NHL Network USA"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "NHL Network"
+      },
+      {
+        "provider": "PPV.ST",
+        "name": "NHL Network"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://nhl-firetv.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_realmadridtv_es",
+    "name": "Real Madrid TV",
+    "code": "ES",
+    "country": "Spain",
+    "group": "Sports",
+    "genre": "Football",
+    "iptvId": "RealMadridTV.es",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Real Madrid TV Spain"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fightnetwork_ca",
+    "name": "Fight Network",
+    "code": "CA",
+    "country": "Canada",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "FightNetwork.ca",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Fight Network"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_kabaddi24x7_in",
+    "name": "Kabaddi 24x7",
+    "code": "IN",
+    "country": "India",
+    "group": "Sports",
+    "genre": "Team sports",
+    "iptvId": "Kabaddi24x7.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fifapluswomen_uk",
+    "name": "FIFA+ Women",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Football",
+    "iptvId": "FIFAPlusWomen.uk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "English",
+        "quality": "720p",
+        "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_beinsportsxtra_us",
+    "name": "beIN SPORTS XTRA",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "beINSPORTSXTRA.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://bein-xtra-xumo.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_skyracing1_au",
+    "name": "Sky Racing 1",
+    "code": "AU",
+    "country": "Australia",
+    "group": "Sports",
+    "genre": "Equestrian",
+    "iptvId": "SkyRacing1.au",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nbcsportsnow_us",
+    "name": "NBC Sports NOW",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "NBCSportsNOW.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_9xm_in",
+    "name": "9XM",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "9XM.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ddnational_in",
+    "name": "DD National",
+    "code": "IN",
+    "country": "India",
+    "group": "TV",
+    "genre": "Entertainment",
+    "iptvId": "DDNational.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/40492a64c1db4a1385ba1a397d357d3a/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ddnews_in",
+    "name": "DD News",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "DDNews.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_aajtak_in",
+    "name": "Aaj Tak",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "AajTak.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7b044d82f0bc462b8be3e2dec0bf2bd2/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_bbcnews_uk",
+    "name": "BBC News",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "BBCNews.uk",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "BBC News Channel HD"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "BBC News"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "North America",
+        "quality": "1080p",
+        "url": "https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8"
+      },
+      {
+        "label": "North America",
+        "quality": "432p",
+        "url": "https://tvsen1.aynaott.com/shn6jGTk/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_cnninternational_us",
+    "name": "CNN International",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "CNNInternational.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Europe",
+        "quality": "1080p",
+        "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
+      },
+      {
+        "label": "North America",
+        "quality": "1080p",
+        "url": "https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_bbcone_uk",
+    "name": "BBC One",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "BBCOne.uk",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "BBC One UK"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "BBC One London"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "London",
+        "quality": "720p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_30agolfkingdom_us",
+    "name": "30A Golf Kingdom",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Golf",
+    "iptvId": "30AGolfKingdom.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_aspor_tr",
+    "name": "A Spor",
+    "code": "TR",
+    "country": "Turkiye",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "ASpor.tr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_accdigitalnetwork_us",
+    "name": "ACC Digital Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "College sports",
+    "iptvId": "ACCDigitalNetwork.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_acisporttv_it",
+    "name": "ACI Sport TV",
+    "code": "IT",
+    "country": "Italy",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "ACISportTV.it",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_aliraqiasport_iq",
+    "name": "Al Iraqia Sport",
+    "code": "IQ",
+    "country": "Iraq",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "AlIraqiaSport.iq",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_beinsportsxtraenespanol_us",
+    "name": "beIN SPORTS XTRA en Español",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "beINSPORTSXTRAenEspanol.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_canalshowsport_ar",
+    "name": "Canal Showsport",
+    "code": "AR",
+    "country": "Argentina",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "CanalShowsport.ar",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_draftkingsnetwork_us",
+    "name": "DraftKings Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "DraftKingsNetwork.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_espn8theocho_us",
+    "name": "ESPN8 The Ocho",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "ESPN8TheOcho.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "US",
+        "quality": "1080p",
+        "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_eurovisionsport_uk",
+    "name": "Eurovision Sport",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "EurovisionSport.uk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Europe",
+        "quality": "1080p",
+        "url": "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fite247_us",
+    "name": "FITE 24/7",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "FITE247.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_flohockey_us",
+    "name": "FloHockey",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Team sports",
+    "iptvId": "FloHockey.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_floracing_us",
+    "name": "FloRacing",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "FloRacing.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_foxsportsnews_au",
+    "name": "FOX Sports News",
+    "code": "AU",
+    "country": "Australia",
+    "group": "Sports",
+    "genre": "Sports news",
+    "iptvId": "FoxSportsNews.au",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ftfsports_us",
+    "name": "FTF Sports",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "FTFSports.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fueltv_pt",
+    "name": "FUEL TV",
+    "code": "PT",
+    "country": "Portugal",
+    "group": "Sports",
+    "genre": "Action sports",
+    "iptvId": "FUELTV.pt",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Australia",
+        "quality": "1080p",
+        "url": "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_glorykickboxing_us",
+    "name": "GLORY Kickboxing",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "GloryKickboxing.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Poland",
+        "quality": "720p",
+        "url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_hbcugosports_us",
+    "name": "HBCU-GO Sports",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "College sports",
+    "iptvId": "HBCUGOSports.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_horsetv_it",
+    "name": "Horse TV",
+    "code": "IT",
+    "country": "Italy",
+    "group": "Sports",
+    "genre": "Equestrian",
+    "iptvId": "HorseTV.it",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://streams2.sofast.tv/vglive-sk-469239/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_lacrossetv_us",
+    "name": "Lacrosse TV",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Team sports",
+    "iptvId": "LacrosseTV.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_lequipe_fr",
+    "name": "L’Équipe",
+    "code": "FR",
+    "country": "France",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "LEquipe.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "L'Equipe France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_msports_pk",
+    "name": "M Sports",
+    "code": "PK",
+    "country": "Pakistan",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "MSports.pk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://cdn.rabta.stream/M-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_monsterjam_us",
+    "name": "Monster Jam",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "MonsterJam.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_morethansportstv_de",
+    "name": "More Than Sports TV",
+    "code": "DE",
+    "country": "Germany",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "MoreThanSportsTV.de",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_mutv_uk",
+    "name": "MUTV",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Football",
+    "iptvId": "MUTV.uk",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "MUTV UK"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nauticalchannel_it",
+    "name": "Nautical Channel",
+    "code": "IT",
+    "country": "Italy",
+    "group": "Sports",
+    "genre": "Action sports",
+    "iptvId": "NauticalChannel.it",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://streams2.sofast.tv/vglive-sk-231198/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_orfsportplus_at",
+    "name": "ORF Sport+",
+    "code": "AT",
+    "country": "Austria",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "ORFSportPlus.at",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_pac12insider_us",
+    "name": "Pac-12 Insider",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "College sports",
+    "iptvId": "Pac12Insider.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://pac12-firetv.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://pac12-roku-us.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_pflmma_us",
+    "name": "PFL MMA",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "PFLMMA.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_pgatour_us",
+    "name": "PGA TOUR",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Golf",
+    "iptvId": "PGATour.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_racerinternational_pl",
+    "name": "RACER International",
+    "code": "PL",
+    "country": "Poland",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "RACERInternational.pl",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "International",
+        "quality": "1080p",
+        "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_racernetwork_us",
+    "name": "RACER Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "RacerNetwork.us",
+    "listings": [
+      {
+        "provider": "TimStreams",
+        "name": "RACER Network"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_racerselect_us",
+    "name": "RACER Select",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "RacerSelect.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_sport1_de",
+    "name": "SPORT1",
+    "code": "DE",
+    "country": "Germany",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "Sport1.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Sport1 Germany"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "540p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_sportitalia_it",
+    "name": "Sportitalia",
+    "code": "IT",
+    "country": "Italy",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "Sportitalia.it",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://sportsitalia-samsungitaly.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_sportitaliasolocalcio_it",
+    "name": "Sportitalia Solocalcio",
+    "code": "IT",
+    "country": "Italy",
+    "group": "Sports",
+    "genre": "Football",
+    "iptvId": "SportitaliaSolocalcio.it",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_sportsgrid_us",
+    "name": "SportsGrid",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Sports news",
+    "iptvId": "SportsGrid.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://sportsgrid-plex.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_stadium_us",
+    "name": "Stadium",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "Stadium.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_strongman_us",
+    "name": "Strongman",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Strength sports",
+    "iptvId": "Strongman.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Champions League · Germany",
+        "quality": "720p",
+        "url": "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8"
+      },
+      {
+        "label": "UK",
+        "quality": "720p",
+        "url": "https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_strongmanchampionsleague_uk",
+    "name": "Strongman Champions League",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Strength sports",
+    "iptvId": "StrongmanChampionsLeague.uk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_swervecombat_us",
+    "name": "Swerve Combat",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "SwerveCombat.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live3/swervecombat_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_swervesports_us",
+    "name": "Swerve Sports",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "SwerveSports.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_talksport_uk",
+    "name": "talkSPORT",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "Sports",
+    "genre": "Sports news",
+    "iptvId": "talkSPORT.uk",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "540p",
+        "url": "https://tvsen6.aynaott.com/talkSPORT/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tennischannel2_us",
+    "name": "Tennis Channel 2",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Tennis",
+    "iptvId": "TennisChannel2.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tracesportstars_fr",
+    "name": "Trace Sport Stars",
+    "code": "FR",
+    "country": "France",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "TraceSportStars.fr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://tracesportstars-klowdtv.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvsbowlingnetwork_us",
+    "name": "TVS Bowling Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "TVSBowlingNetwork.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvsboxing_us",
+    "name": "TVS Boxing",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Combat sports",
+    "iptvId": "TVSBoxing.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvsclassicsports_us",
+    "name": "TVS Classic Sports",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "TVSClassicSports.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvssportsbureau_us",
+    "name": "TVS Sports Bureau",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Sports news",
+    "iptvId": "TVSSportsBureau.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvsturbo_us",
+    "name": "TVS Turbo",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Motorsports",
+    "iptvId": "TVSTurbo.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "360p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvswomensports_us",
+    "name": "TVS Women Sports",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "TVSWomenSports.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_unbeaten_us",
+    "name": "Unbeaten",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "Unbeaten.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://unbeaten-tcl.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_womenssportsnetwork_us",
+    "name": "Women's Sports Network",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "WomensSportsNetwork.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://womensnetwork-vizio.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_worldoffreesports_de",
+    "name": "World of Freesports",
+    "code": "DE",
+    "country": "Germany",
+    "group": "Sports",
+    "genre": "Action sports",
+    "iptvId": "WorldofFreesports.de",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_worldpokertour_us",
+    "name": "World Poker Tour",
+    "code": "US",
+    "country": "United States",
+    "group": "Sports",
+    "genre": "Multi-sport",
+    "iptvId": "WorldPokerTour.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "USA",
+        "quality": "1080p",
+        "url": "https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_abpnews_in",
+    "name": "ABP News",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "ABPNews.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_aljazeeramubasher_qa",
+    "name": "Al Jazeera Mubasher",
+    "code": "QA",
+    "country": "Qatar",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "AlJazeeraMubasher.qa",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_bfmtv_fr",
+    "name": "BFM TV",
+    "code": "FR",
+    "country": "France",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "BFMTV.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "BFM TV France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_bloombergtv_us",
+    "name": "Bloomberg TV+",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "Business",
+    "iptvId": "BloombergTV.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Poland",
+        "quality": "1080p",
+        "url": "https://86ebec83.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ1RWUGx1c19ITFM/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_cgtn_cn",
+    "name": "CGTN",
+    "code": "CN",
+    "country": "China",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "CGTN.cn",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_cnews_fr",
+    "name": "CNews",
+    "code": "FR",
+    "country": "France",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "CNews.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "CNews France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_courttv_us",
+    "name": "Court TV",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "CourtTV.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Court TV USA"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://wurlewscripps.global.transmit.live/hls/6913ad861e71ac7d1225dd7c/v1/scripps_courttv_2/vizio_us/latest/main/hls/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_euronewsenglish_fr",
+    "name": "Euronews English",
+    "code": "FR",
+    "country": "France",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "EuronewsEnglish.fr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_france24_fr",
+    "name": "France 24 English",
+    "code": "FR",
+    "country": "France",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "France24.fr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "English",
+        "quality": "1080p",
+        "url": "https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "English",
+        "quality": "1080p",
+        "url": "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_indiatoday_in",
+    "name": "India Today",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "IndiaToday.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_indiatv_in",
+    "name": "India TV",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "IndiaTV.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_lci_fr",
+    "name": "LCI",
+    "code": "FR",
+    "country": "France",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "LCI.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "LCI France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nbcnewsnow_us",
+    "name": "NBC News NOW",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "NBCNewsNOW.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ndtvindia_in",
+    "name": "NDTV India",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "NDTVIndia.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_newsnation_in",
+    "name": "News Nation",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "NewsNation.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_news18india_in",
+    "name": "News18 India",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "News18India.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nhkworldjapan_jp",
+    "name": "NHK World-Japan",
+    "code": "JP",
+    "country": "Japan",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "NHKWorldJapan.jp",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_republictv_in",
+    "name": "Republic TV",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "RepublicTV.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/271/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_skynews_ie",
+    "name": "Sky News",
+    "code": "IE",
+    "country": "Ireland",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "SkyNews.ie",
+    "listings": [
+      {
+        "provider": "TimStreams",
+        "name": "Sky News"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_theweatherchannel_us",
+    "name": "The Weather Channel",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "Weather",
+    "iptvId": "TheWeatherChannel.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "The Weather Channel"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "The Weather Channel"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_trtworld_tr",
+    "name": "TRT World",
+    "code": "TR",
+    "country": "Turkiye",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "TRTWorld.tr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1440p",
+        "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "1080p",
+        "url": "https://cdn.pishow.tv/ott/live/266/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tvpinfo_pl",
+    "name": "TVP Info",
+    "code": "PL",
+    "country": "Poland",
+    "group": "News",
+    "genre": "World news",
+    "iptvId": "TVPInfo.pl",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "TVP INFO"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_weathernation_us",
+    "name": "WeatherNation",
+    "code": "US",
+    "country": "United States",
+    "group": "News",
+    "genre": "Weather",
+    "iptvId": "WeatherNation.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_wion_in",
+    "name": "WION",
+    "code": "IN",
+    "country": "India",
+    "group": "News",
+    "genre": "Indian news",
+    "iptvId": "WION.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_3sat_de",
+    "name": "3sat",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "3sat.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "3sat DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_6ter_fr",
+    "name": "6ter",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "Entertainment",
+    "iptvId": "6ter.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "6ter France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_abc_us",
+    "name": "ABC",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "ABC.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "ABC USA"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "ABC"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "ABC 6 Austin TX (KAAL)",
+        "quality": "1080p",
+        "url": "https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "ABC 3 Lafayette LA (KATC)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_arte_fr",
+    "name": "ARTE France",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "Culture",
+    "iptvId": "arte.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Arte France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_arte_de",
+    "name": "ARTE Germany",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "Culture",
+    "iptvId": "arte.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Arte DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_aztecauno_mx",
+    "name": "Azteca Uno",
+    "code": "MX",
+    "country": "Mexico",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "AztecaUno.mx",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Azteca Uno MX"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Mexico +1",
+        "quality": "720p",
+        "url": "https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_bbctwo_uk",
+    "name": "BBC Two",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "BBCTwo.uk",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "BBC Two UK"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "BBC Two"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_brfernsehen_de",
+    "name": "BR Fernsehen",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "BRFernsehen.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "BR Fernsehen DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Süd",
+        "quality": "1080p",
+        "url": "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_cbs_us",
+    "name": "CBS",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "CBS.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "CBS USA"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "CBS"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "CBS 3 Omaha NE (KMTV)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "CBS 7 Bozeman MT (KBZK)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_channel4_uk",
+    "name": "Channel 4",
+    "code": "UK",
+    "country": "United Kingdom",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Channel4.uk",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Channel 4 UK"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "UK",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_comet_us",
+    "name": "Comet",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Comet.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Comet USA"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://fast-channels.sinclairstoryline.com/COMET/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ddbharati_in",
+    "name": "DD Bharati",
+    "code": "IN",
+    "country": "India",
+    "group": "TV",
+    "genre": "Culture",
+    "iptvId": "DDBharati.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/10/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "504p",
+        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_ddindia_in",
+    "name": "DD India",
+    "code": "IN",
+    "country": "India",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "DDIndia.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/23/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_discoverychannel_it",
+    "name": "Discovery Channel",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "Documentaries",
+    "iptvId": "DiscoveryChannel.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Discovery Channel"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "Discovery Channel"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_discoveryturbo_it",
+    "name": "Discovery Turbo",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "Documentaries",
+    "iptvId": "DiscoveryTurbo.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Discovery Turbo"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "Discovery Turbo"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_elgourmet_ar",
+    "name": "El Gourmet",
+    "code": "AR",
+    "country": "Argentina",
+    "group": "TV",
+    "genre": "Lifestyle",
+    "iptvId": "ElGourmet.ar",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "South",
+        "quality": "1080p",
+        "url": "https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8"
+      },
+      {
+        "label": "Panregional",
+        "quality": "1080p",
+        "url": "https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_foodnetwork_it",
+    "name": "Food Network",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "Lifestyle",
+    "iptvId": "FoodNetwork.it",
+    "listings": [
+      {
+        "provider": "TimStreams",
+        "name": "Food Network"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_fox_us",
+    "name": "FOX",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Fox.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "FOX USA"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "Fox"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "FOX 13 Salt Lake City UT (KSTU)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "FOX 17 Grand Rapids MI (WXMI)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_france2_fr",
+    "name": "France 2",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "France2.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "France 2"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_france3_fr",
+    "name": "France 3",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "France3.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "France 3"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "National",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_france4_fr",
+    "name": "France 4",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "Entertainment",
+    "iptvId": "France4.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "France 4"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_france5_fr",
+    "name": "France 5",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "France5.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "France 5"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_hgtv_it",
+    "name": "HGTV",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "Lifestyle",
+    "iptvId": "HGTV.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "HGTV"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "HGTV"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_italia1_it",
+    "name": "Italia 1",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Italia1.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Italia 1 Italy"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_la7_it",
+    "name": "LA7",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "LA7.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "La7 Italy"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3k8wzt41aflvx.cloudfront.net/LA7HD/Live.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_lasestrellas_mx",
+    "name": "Las Estrellas",
+    "code": "MX",
+    "country": "Mexico",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "LasEstrellas.mx",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Las Estrellas"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_m6_fr",
+    "name": "M6",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "M6.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "M6 France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_megatv_us",
+    "name": "Mega TV",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "MegaTV.us",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "WSBS-DT1",
+        "quality": "1080p",
+        "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_mtv_fr",
+    "name": "MTV",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "MTV.fr",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_nbc_us",
+    "name": "NBC",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "NBC.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "NBC USA"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "NBC"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "NBC 2 Tulsa OK (KJRH)",
+        "quality": "1080p",
+        "url": "https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "label": "NBC 10 Rochester NY (WHEC)",
+        "quality": "1080p",
+        "url": "https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rai1_it",
+    "name": "Rai 1",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Rai1.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Rai 1 Italy"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rai2_it",
+    "name": "Rai 2",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Rai2.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Rai 2 Italy"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rai3_it",
+    "name": "Rai 3",
+    "code": "IT",
+    "country": "Italy",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "Rai3.it",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Rai 3 Italy"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8"
+      },
+      {
+        "label": "Friuli Venezia Giulia",
+        "quality": "408p",
+        "url": "https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rmcstory_fr",
+    "name": "RMC Story",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "Documentaries",
+    "iptvId": "RMCStory.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "RMC Story France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_story/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_rtl_de",
+    "name": "RTL",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "RTL.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "RTL DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_sixx_de",
+    "name": "sixx",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "sixx.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Sixx DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_srfernsehen_de",
+    "name": "SR Fernsehen",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "SRFernsehen.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "SR Fernsehen DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tf1_fr",
+    "name": "TF1",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "TF1.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "TF1 France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_tmc_fr",
+    "name": "TMC",
+    "code": "FR",
+    "country": "France",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "TMC.fr",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "TMC France"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "1080p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_unimas_us",
+    "name": "UniMas",
+    "code": "US",
+    "country": "United States",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "UniMas.us",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "Unimas"
+      },
+      {
+        "provider": "TimStreams",
+        "name": "UniMas"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "KUVN-DT1",
+        "quality": "1080p",
+        "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_zdf_de",
+    "name": "ZDF",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "General TV",
+    "iptvId": "ZDF.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "ZDF DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "540p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "HLS",
+        "url": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_zdfinfo_de",
+    "name": "ZDFinfo",
+    "code": "DE",
+    "country": "Germany",
+    "group": "TV",
+    "genre": "Culture",
+    "iptvId": "ZDFinfo.de",
+    "listings": [
+      {
+        "provider": "DaddyLive",
+        "name": "ZDF Info DE"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "720p",
+        "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_9xjalwa_in",
+    "name": "9X Jalwa",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "9XJalwa.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_9xjhakaas_in",
+    "name": "9X Jhakaas",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "9XJhakaas.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/6/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_9xtashan_in",
+    "name": "9X Tashan",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "9XTashan.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "1080p",
+        "url": "https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/1613/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_b4umusic_in",
+    "name": "B4U Music",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "B4UMusic.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Live",
+        "quality": "576p",
+        "url": "https://cdn.pishow.tv/ott/live/415/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "fmhy_musicindia_in",
+    "name": "Music India",
+    "code": "IN",
+    "country": "India",
+    "group": "Music",
+    "genre": "Music",
+    "iptvId": "MusicIndia.in",
+    "listings": [],
+    "feeds": [
+      {
+        "label": "Source 1",
+        "quality": "720p",
+        "url": "https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8"
+      },
+      {
+        "label": "Source 2",
+        "quality": "720p",
+        "url": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8"
+      }
+    ]
+  }
+]

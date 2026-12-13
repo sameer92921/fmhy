@@ -1,0 +1,180 @@
+{
+  "id": "org.sameer92921.fmhy.live",
+  "version": "1.0.0",
+  "name": "FMHY Live",
+  "description": "Live TV with direct HLS feeds. Browse sports, Indian channels, news, TV and music. Pick a feed in the Stremio player.",
+  "types": [
+    "tv"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "fmhy_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "fmhy_"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "sports",
+      "name": "FMHY · Live sports",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Action sports",
+            "College sports",
+            "Combat sports",
+            "Equestrian",
+            "Football",
+            "Golf",
+            "Motorsports",
+            "Multi-sport",
+            "Sports news",
+            "Strength sports",
+            "Team sports",
+            "Tennis"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "india",
+      "name": "FMHY · India",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Culture",
+            "Entertainment",
+            "General TV",
+            "Indian news",
+            "Multi-sport",
+            "Music",
+            "Team sports"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "matches",
+      "name": "FMHY · Guide matches",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "DaddyLive",
+            "OnDemand",
+            "PPV.ST",
+            "TimStreams"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "news",
+      "name": "FMHY · News & weather",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Business",
+            "Indian news",
+            "Weather",
+            "World news"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "variety",
+      "name": "FMHY · TV & music",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Culture",
+            "Documentaries",
+            "Entertainment",
+            "General TV",
+            "Lifestyle",
+            "Music"
+          ]
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "all",
+      "name": "FMHY · All channels",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Action sports",
+            "Business",
+            "College sports",
+            "Combat sports",
+            "Culture",
+            "Documentaries",
+            "Entertainment",
+            "Equestrian",
+            "Football",
+            "General TV",
+            "Golf",
+            "Indian news",
+            "Lifestyle",
+            "Motorsports",
+            "Multi-sport",
+            "Music",
+            "Sports news",
+            "Strength sports",
+            "Team sports",
+            "Tennis",
+            "Weather",
+            "World news"
+          ]
+        },
+        {
+          "name": "skip"
+        },
+        {
+          "name": "search"
+        }
+      ]
+    }
+  ]
+}

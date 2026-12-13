@@ -1,0 +1,11 @@
+{
+  "name": "fmhy-live",
+  "version": "1.0.0",
+  "description": "Native live TV for Stremio, served via one Vercel function",
+  "private": true,
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "test": "node --test",
+    "check:feeds": "node scripts/check-feeds.js"
+  }
+}

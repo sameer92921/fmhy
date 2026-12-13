@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1112">
+  <title>FMHY Live · TV for Stremio</title>
+  <link rel="icon" href="/art/logo.png">
+  <link rel="stylesheet" href="/screen.css">
+  <script src="/guide.js" defer></script>
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand"><img src="/art/logo.png" width="34" height="34" alt="">FMHY Live</div>
+    <a class="reference" href="https://github.com/sameer92921/fmhy/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">Source notes ↗</a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">STREMIO ADD-ON</div>
+        <h1>Live TV, in Stremio.</h1>
+        <p id="stats">Sports, news, entertainment and music on your TV.</p>
+      </div>
+      <div class="setup">
+        <a id="install" class="primary">Install in Stremio <span aria-hidden="true">↗</span></a>
+        <div class="copy"><input id="url" readonly aria-label="Manifest URL"><button id="copy">Copy URL</button></div>
+        <small id="hint" role="status">Or paste this link into Stremio’s add-on search.</small>
+      </div>
+    </section>
+    <section class="directory">
+      <div class="toolbar">
+        <h2>Channels <span id="count"></span></h2>
+        <label class="search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+          <input id="search" type="search" placeholder="Search channels or countries" aria-label="Search channels or countries">
+        </label>
+      </div>
+      <div class="filters">
+        <nav aria-label="Categories" id="categories"></nav>
+        <select id="genre" aria-label="Narrow results" hidden></select>
+      </div>
+      <p id="notice" role="status">Loading channels…</p>
+      <div id="grid"></div>
+      <p class="foot">Choose a channel to see its feeds. Playback starts in a compatible Stremio app. Availability varies by region and device.</p>
+    </section>
+  </main>
+  <dialog aria-labelledby="name">
+    <form method="dialog"><button aria-label="Close" class="close">×</button></form>
+    <div class="eyebrow" id="category"></div>
+    <h2 id="name"></h2>
+    <p id="details"></p>
+    <p>In Stremio, open Discover, select TV and find this channel under FMHY Live.</p>
+    <a class="primary" id="dialog-install">Install in Stremio <span aria-hidden="true">↗</span></a>
+  </dialog>
+</body>
+</html>
